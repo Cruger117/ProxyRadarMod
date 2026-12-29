@@ -41,7 +41,7 @@ En la raíz del paquete se incluyen `Desactivar consolas UE4SS.bat` y `Desactiva
 
 ## Capturas In-Game
 
-![Capturas de Pantalla](Capturas.jpg)
+![Capturas de Pantalla](Preview.jpg)
 
 ## Código y licencia
 
